@@ -1,0 +1,95 @@
+{
+    "seq": 9,
+    "rows": [
+        {
+            "id": 1,
+            "candidato_id": 1,
+            "cargo_id": 1,
+            "nota_ponderada": 87,
+            "pct_conjunto": 78.57,
+            "situacao": "classificavel",
+            "motivo": "",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":16,\"possiveis\":20,\"pct\":80,\"acertos\":16,\"peso\":1,\"ausente\":false},\"2\":{\"codigo\":\"P2\",\"pontos\":24,\"possiveis\":30,\"pct\":80,\"acertos\":24,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":8,\"possiveis\":10,\"pct\":80,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":7,\"possiveis\":10,\"pct\":70,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        },
+        {
+            "id": 2,
+            "candidato_id": 2,
+            "cargo_id": 1,
+            "nota_ponderada": 54,
+            "pct_conjunto": 42.86,
+            "situacao": "eliminado",
+            "motivo": "Eliminado na prova P1 (0,0% < 20%)",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":0,\"possiveis\":20,\"pct\":0,\"acertos\":null,\"peso\":1,\"ausente\":true},\"2\":{\"codigo\":\"P2\",\"pontos\":18,\"possiveis\":30,\"pct\":60,\"acertos\":18,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":6,\"possiveis\":10,\"pct\":60,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":6,\"possiveis\":10,\"pct\":60,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        },
+        {
+            "id": 3,
+            "candidato_id": 3,
+            "cargo_id": 1,
+            "nota_ponderada": 61,
+            "pct_conjunto": 50,
+            "situacao": "eliminado",
+            "motivo": "Eliminado na prova P1 (15,0% < 20%)",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":3,\"possiveis\":20,\"pct\":15,\"acertos\":3,\"peso\":1,\"ausente\":false},\"2\":{\"codigo\":\"P2\",\"pontos\":20,\"possiveis\":30,\"pct\":66.67,\"acertos\":20,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":6,\"possiveis\":10,\"pct\":60,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":6,\"possiveis\":10,\"pct\":60,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        },
+        {
+            "id": 4,
+            "candidato_id": 4,
+            "cargo_id": 1,
+            "nota_ponderada": 30,
+            "pct_conjunto": 28.57,
+            "situacao": "eliminado",
+            "motivo": "Eliminado pelo conjunto de provas (28,6% < 30%)",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":5,\"possiveis\":20,\"pct\":25,\"acertos\":5,\"peso\":1,\"ausente\":false},\"2\":{\"codigo\":\"P2\",\"pontos\":7,\"possiveis\":30,\"pct\":23.33,\"acertos\":7,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":3,\"possiveis\":10,\"pct\":30,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":5,\"possiveis\":10,\"pct\":50,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        },
+        {
+            "id": 5,
+            "candidato_id": 5,
+            "cargo_id": 1,
+            "nota_ponderada": 74,
+            "pct_conjunto": 67.14,
+            "situacao": "classificavel",
+            "motivo": "",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":14,\"possiveis\":20,\"pct\":70,\"acertos\":14,\"peso\":1,\"ausente\":false},\"2\":{\"codigo\":\"P2\",\"pontos\":20,\"possiveis\":30,\"pct\":66.67,\"acertos\":20,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":7,\"possiveis\":10,\"pct\":70,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":6,\"possiveis\":10,\"pct\":60,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        },
+        {
+            "id": 6,
+            "candidato_id": 6,
+            "cargo_id": 1,
+            "nota_ponderada": 82,
+            "pct_conjunto": 74.29,
+            "situacao": "classificavel",
+            "motivo": "",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":15,\"possiveis\":20,\"pct\":75,\"acertos\":15,\"peso\":1,\"ausente\":false},\"2\":{\"codigo\":\"P2\",\"pontos\":22,\"possiveis\":30,\"pct\":73.33,\"acertos\":22,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":8,\"possiveis\":10,\"pct\":80,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":7,\"possiveis\":10,\"pct\":70,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        },
+        {
+            "id": 7,
+            "candidato_id": 7,
+            "cargo_id": 1,
+            "nota_ponderada": 82,
+            "pct_conjunto": 74.29,
+            "situacao": "classificavel",
+            "motivo": "",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":15,\"possiveis\":20,\"pct\":75,\"acertos\":15,\"peso\":1,\"ausente\":false},\"2\":{\"codigo\":\"P2\",\"pontos\":22,\"possiveis\":30,\"pct\":73.33,\"acertos\":22,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":8,\"possiveis\":10,\"pct\":80,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":7,\"possiveis\":10,\"pct\":70,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        },
+        {
+            "id": 8,
+            "candidato_id": 8,
+            "cargo_id": 1,
+            "nota_ponderada": 84,
+            "pct_conjunto": 78.57,
+            "situacao": "classificavel",
+            "motivo": "",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":18,\"possiveis\":20,\"pct\":90,\"acertos\":18,\"peso\":1,\"ausente\":false},\"2\":{\"codigo\":\"P2\",\"pontos\":22,\"possiveis\":30,\"pct\":73.33,\"acertos\":22,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":7,\"possiveis\":10,\"pct\":70,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":8,\"possiveis\":10,\"pct\":80,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        },
+        {
+            "id": 9,
+            "candidato_id": 9,
+            "cargo_id": 1,
+            "nota_ponderada": 67,
+            "pct_conjunto": 61.43,
+            "situacao": "classificavel",
+            "motivo": "",
+            "detalhes": "{\"1\":{\"codigo\":\"P1\",\"pontos\":12,\"possiveis\":20,\"pct\":60,\"acertos\":12,\"peso\":1,\"ausente\":false},\"2\":{\"codigo\":\"P2\",\"pontos\":18,\"possiveis\":30,\"pct\":60,\"acertos\":18,\"peso\":2,\"ausente\":false},\"3\":{\"codigo\":\"P3\",\"pontos\":6,\"possiveis\":10,\"pct\":60,\"acertos\":null,\"peso\":2,\"ausente\":false},\"4\":{\"codigo\":\"P4\",\"pontos\":7,\"possiveis\":10,\"pct\":70,\"acertos\":null,\"peso\":1,\"ausente\":false}}"
+        }
+    ]
+}

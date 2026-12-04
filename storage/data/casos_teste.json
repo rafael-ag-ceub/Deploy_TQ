@@ -1,0 +1,453 @@
+{
+    "seq": 56,
+    "rows": [
+        {
+            "id": 1,
+            "codigo": "CT01.1",
+            "uc": "UC01",
+            "titulo": "Login com credenciais válidas do Supervisor",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 2,
+            "codigo": "CT01.2",
+            "uc": "UC01",
+            "titulo": "Login com senha inválida",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 3,
+            "codigo": "CT01.3",
+            "uc": "UC01",
+            "titulo": "Login com campo login em branco",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 4,
+            "codigo": "CT02.1",
+            "uc": "UC02",
+            "titulo": "Cadastrar concurso com dados válidos",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 5,
+            "codigo": "CT02.2",
+            "uc": "UC02",
+            "titulo": "Vagas PcD maiores que vagas totais",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 6,
+            "codigo": "CT02.3",
+            "uc": "UC02",
+            "titulo": "Término das inscrições anterior ao início",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 7,
+            "codigo": "CT02.4",
+            "uc": "UC02",
+            "titulo": "Número do edital não informado",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 8,
+            "codigo": "CT02.5",
+            "uc": "UC02",
+            "titulo": "Alterar a taxa de inscrição do concurso",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 9,
+            "codigo": "CT02.6",
+            "uc": "UC02",
+            "titulo": "Cancelar o cadastro do concurso",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 10,
+            "codigo": "CT03.1",
+            "uc": "UC03",
+            "titulo": "Cadastrar prova objetiva válida",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 11,
+            "codigo": "CT03.2",
+            "uc": "UC03",
+            "titulo": "Cadastrar prova prática sem faixa de questões",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 12,
+            "codigo": "CT03.3",
+            "uc": "UC03",
+            "titulo": "Número final da questão menor que o inicial",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 13,
+            "codigo": "CT03.4",
+            "uc": "UC03",
+            "titulo": "Percentual mínimo acima de 100",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 14,
+            "codigo": "CT03.5",
+            "uc": "UC03",
+            "titulo": "Definir ordem de desempate",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 15,
+            "codigo": "CT03.6",
+            "uc": "UC03",
+            "titulo": "Área de conhecimento não informada",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 16,
+            "codigo": "CT04.1",
+            "uc": "UC04",
+            "titulo": "Cadastrar candidato com dados válidos",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 17,
+            "codigo": "CT04.2",
+            "uc": "UC04",
+            "titulo": "Cadastrar candidato no último dia permitido",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 18,
+            "codigo": "CT04.3",
+            "uc": "UC04",
+            "titulo": "Cadastrar candidato após o prazo",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 19,
+            "codigo": "CT04.4",
+            "uc": "UC04",
+            "titulo": "Cadastrar candidato com CPF inválido",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 20,
+            "codigo": "CT04.5",
+            "uc": "UC04",
+            "titulo": "Candidato deficiente sem informar a deficiência",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 21,
+            "codigo": "CT04.6",
+            "uc": "UC04",
+            "titulo": "Cadastrar candidato deficiente físico",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 22,
+            "codigo": "CT05.1",
+            "uc": "UC05",
+            "titulo": "Cadastrar local de prova válido",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 23,
+            "codigo": "CT05.2",
+            "uc": "UC05",
+            "titulo": "Alocar candidatos com capacidade suficiente",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 24,
+            "codigo": "CT05.3",
+            "uc": "UC05",
+            "titulo": "Cadastrar local sem informar a sala",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 25,
+            "codigo": "CT05.4",
+            "uc": "UC05",
+            "titulo": "Alocar candidatos com capacidade insuficiente",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 26,
+            "codigo": "CT06.1",
+            "uc": "UC06",
+            "titulo": "Registrar candidato ausente",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 27,
+            "codigo": "CT06.2",
+            "uc": "UC06",
+            "titulo": "Registrar gabarito de candidato presente",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 28,
+            "codigo": "CT06.3",
+            "uc": "UC06",
+            "titulo": "Registrar alternativa inválida",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 29,
+            "codigo": "CT06.4",
+            "uc": "UC06",
+            "titulo": "Registrar gabarito de candidato ausente",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 30,
+            "codigo": "CT06.5",
+            "uc": "UC06",
+            "titulo": "Informar inscrição inexistente",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 31,
+            "codigo": "CT07.1",
+            "uc": "UC07",
+            "titulo": "Cadastrar gabarito oficial completo",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 32,
+            "codigo": "CT07.2",
+            "uc": "UC07",
+            "titulo": "Corrigir prova de candidato aprovado",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 33,
+            "codigo": "CT07.3",
+            "uc": "UC07",
+            "titulo": "Eliminar candidato pelo percentual mínimo da prova",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 34,
+            "codigo": "CT07.4",
+            "uc": "UC07",
+            "titulo": "Eliminar candidato pelo percentual do conjunto",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 35,
+            "codigo": "CT07.5",
+            "uc": "UC07",
+            "titulo": "Acesso ao gabarito oficial por perfil não autorizado",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 36,
+            "codigo": "CT07.6",
+            "uc": "UC07",
+            "titulo": "Gabarito oficial incompleto",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 37,
+            "codigo": "CT08.1",
+            "uc": "UC08",
+            "titulo": "Cadastrar recurso válido",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 38,
+            "codigo": "CT08.2",
+            "uc": "UC08",
+            "titulo": "Cadastrar recurso com questão fora da prova",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 39,
+            "codigo": "CT08.3",
+            "uc": "UC08",
+            "titulo": "Deferir recurso com mudança de gabarito",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 40,
+            "codigo": "CT08.4",
+            "uc": "UC08",
+            "titulo": "Anular questão",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 41,
+            "codigo": "CT08.5",
+            "uc": "UC08",
+            "titulo": "Indeferir recurso",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 42,
+            "codigo": "CT09.1",
+            "uc": "UC09",
+            "titulo": "Cartão de confirmação antes da liberação",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 43,
+            "codigo": "CT09.2",
+            "uc": "UC09",
+            "titulo": "Cartão de confirmação liberado",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 44,
+            "codigo": "CT09.3",
+            "uc": "UC09",
+            "titulo": "Relação candidato\/vaga liberada",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 45,
+            "codigo": "CT09.4",
+            "uc": "UC09",
+            "titulo": "Lista de locais sem locais cadastrados",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 46,
+            "codigo": "CT09.5",
+            "uc": "UC09",
+            "titulo": "Gabarito oficial no dia da última prova",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 47,
+            "codigo": "CT09.6",
+            "uc": "UC09",
+            "titulo": "Gabarito oficial liberado",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 48,
+            "codigo": "CT09.7",
+            "uc": "UC09",
+            "titulo": "Cartão com CPF\/inscrição não encontrados",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 49,
+            "codigo": "CT10.1",
+            "uc": "UC10",
+            "titulo": "Consultar resultado parcial",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 50,
+            "codigo": "CT10.2",
+            "uc": "UC10",
+            "titulo": "Consultar resultado final com classificação",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 51,
+            "codigo": "CT10.3",
+            "uc": "UC10",
+            "titulo": "Desempate pela prova P2",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 52,
+            "codigo": "CT10.4",
+            "uc": "UC10",
+            "titulo": "Desempate pelo candidato mais idoso",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 53,
+            "codigo": "CT10.5",
+            "uc": "UC10",
+            "titulo": "Resultado final não processado",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 54,
+            "codigo": "CT11.1",
+            "uc": "UC11",
+            "titulo": "Gerar relatório financeiro",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 55,
+            "codigo": "CT11.2",
+            "uc": "UC11",
+            "titulo": "Relatório acessado por perfil não autorizado",
+            "status": "pendente",
+            "obs": ""
+        },
+        {
+            "id": 56,
+            "codigo": "CT11.3",
+            "uc": "UC11",
+            "titulo": "Banco conveniado indisponível",
+            "status": "pendente",
+            "obs": ""
+        }
+    ]
+}

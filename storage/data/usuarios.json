@@ -1,0 +1,26 @@
+{
+    "seq": 3,
+    "rows": [
+        {
+            "id": 1,
+            "login": "ds.teste",
+            "nome": "Operador de Seleção",
+            "perfil": "selecao",
+            "senha": "Sup@2026"
+        },
+        {
+            "id": 2,
+            "login": "dr.teste",
+            "nome": "Operador de Resultados",
+            "perfil": "resultados",
+            "senha": "Sup@2026"
+        },
+        {
+            "id": 3,
+            "login": "supervisor.teste",
+            "nome": "Supervisor de Seleção",
+            "perfil": "supervisor",
+            "senha": "Sup@2026"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "seq": 2,
+    "rows": [
+        {
+            "id": 1,
+            "cargo_id": 1,
+            "uf": "RJ",
+            "municipio": "Rio de Janeiro",
+            "vagas": 5,
+            "vagas_pcd": 1
+        },
+        {
+            "id": 2,
+            "cargo_id": 1,
+            "uf": "MG",
+            "municipio": "Belo Horizonte",
+            "vagas": 10,
+            "vagas_pcd": 1
+        }
+    ]
+}

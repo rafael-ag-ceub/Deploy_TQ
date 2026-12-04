@@ -1,0 +1,45 @@
+{
+    "seq": 5,
+    "rows": [
+        {
+            "id": 1,
+            "concurso_id": 1,
+            "banco": "Banco A",
+            "data_pagamento": "2026-01-12",
+            "quantidade": 120,
+            "valor_unitario": 85
+        },
+        {
+            "id": 2,
+            "concurso_id": 1,
+            "banco": "Banco A",
+            "data_pagamento": "2026-01-25",
+            "quantidade": 100,
+            "valor_unitario": 85
+        },
+        {
+            "id": 3,
+            "concurso_id": 1,
+            "banco": "Banco A",
+            "data_pagamento": "2026-02-08",
+            "quantidade": 80,
+            "valor_unitario": 85
+        },
+        {
+            "id": 4,
+            "concurso_id": 1,
+            "banco": "Banco B",
+            "data_pagamento": "2026-01-20",
+            "quantidade": 110,
+            "valor_unitario": 85
+        },
+        {
+            "id": 5,
+            "concurso_id": 1,
+            "banco": "Banco B",
+            "data_pagamento": "2026-02-10",
+            "quantidade": 90,
+            "valor_unitario": 85
+        }
+    ]
+}

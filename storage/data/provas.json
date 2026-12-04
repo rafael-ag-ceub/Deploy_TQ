@@ -1,0 +1,61 @@
+{
+    "seq": 4,
+    "rows": [
+        {
+            "id": 1,
+            "cargo_id": 1,
+            "codigo": "P1",
+            "tipo": "objetiva",
+            "area": "Língua Portuguesa e Raciocínio Lógico",
+            "q_ini": 1,
+            "q_fim": 20,
+            "pontos_questao": 1,
+            "peso": 1,
+            "carater": "eliminatoria",
+            "data_prova": "2026-03-15",
+            "pct_min": 20,
+            "ordem_desempate": 3
+        },
+        {
+            "id": 2,
+            "cargo_id": 1,
+            "codigo": "P2",
+            "tipo": "objetiva",
+            "area": "Conhecimentos Específicos",
+            "q_ini": 21,
+            "q_fim": 50,
+            "pontos_questao": 1,
+            "peso": 2,
+            "carater": "eliminatoria",
+            "data_prova": "2026-03-15",
+            "pct_min": 20,
+            "ordem_desempate": 1
+        },
+        {
+            "id": 3,
+            "cargo_id": 1,
+            "codigo": "P3",
+            "tipo": "discursiva",
+            "area": "Redação Técnica",
+            "pontos_questao": null,
+            "peso": 2,
+            "carater": "classificatoria",
+            "data_prova": "2026-03-21",
+            "pct_min": 0,
+            "ordem_desempate": 2
+        },
+        {
+            "id": 4,
+            "cargo_id": 1,
+            "codigo": "P4",
+            "tipo": "pratica",
+            "area": "Prática de Informática",
+            "pontos_questao": null,
+            "peso": 1,
+            "carater": "eliminatoria",
+            "data_prova": "2026-03-22",
+            "pct_min": 50,
+            "ordem_desempate": null
+        }
+    ]
+}

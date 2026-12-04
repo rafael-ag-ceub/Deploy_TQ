@@ -1,0 +1,15 @@
+{
+    "seq": 1,
+    "rows": [
+        {
+            "id": 1,
+            "empresa": "Companhia de Saneamento do Planalto — CSP",
+            "edital": "01\/2026",
+            "data_publicacao": "2026-01-05",
+            "taxa": 85,
+            "inscricao_inicio": "2026-01-12",
+            "inscricao_fim": "2026-02-11",
+            "pct_conjunto": 30
+        }
+    ]
+}

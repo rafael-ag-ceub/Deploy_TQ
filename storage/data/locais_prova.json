@@ -1,0 +1,85 @@
+{
+    "seq": 8,
+    "rows": [
+        {
+            "id": 1,
+            "prova_id": 1,
+            "localidade_id": 1,
+            "local_nome": "Colégio Estadual Central",
+            "endereco": "Av. Presidente Vargas, 1000 — Centro — Rio de Janeiro\/RJ",
+            "sala": "101",
+            "capacidade": 40,
+            "horario": "2026-03-15 08:00"
+        },
+        {
+            "id": 2,
+            "prova_id": 1,
+            "localidade_id": 2,
+            "local_nome": "Escola Estadual Afonso Pena",
+            "endereco": "Av. Afonso Pena, 500 — Centro — Belo Horizonte\/MG",
+            "sala": "201",
+            "capacidade": 40,
+            "horario": "2026-03-15 08:00"
+        },
+        {
+            "id": 3,
+            "prova_id": 2,
+            "localidade_id": 1,
+            "local_nome": "Colégio Estadual Central",
+            "endereco": "Av. Presidente Vargas, 1000 — Centro — Rio de Janeiro\/RJ",
+            "sala": "101",
+            "capacidade": 40,
+            "horario": "2026-03-15 08:00"
+        },
+        {
+            "id": 4,
+            "prova_id": 2,
+            "localidade_id": 2,
+            "local_nome": "Escola Estadual Afonso Pena",
+            "endereco": "Av. Afonso Pena, 500 — Centro — Belo Horizonte\/MG",
+            "sala": "201",
+            "capacidade": 40,
+            "horario": "2026-03-15 08:00"
+        },
+        {
+            "id": 5,
+            "prova_id": 3,
+            "localidade_id": 1,
+            "local_nome": "Colégio Estadual Central",
+            "endereco": "Av. Presidente Vargas, 1000 — Centro — Rio de Janeiro\/RJ",
+            "sala": "101",
+            "capacidade": 40,
+            "horario": "2026-03-21 08:00"
+        },
+        {
+            "id": 6,
+            "prova_id": 3,
+            "localidade_id": 2,
+            "local_nome": "Escola Estadual Afonso Pena",
+            "endereco": "Av. Afonso Pena, 500 — Centro — Belo Horizonte\/MG",
+            "sala": "201",
+            "capacidade": 40,
+            "horario": "2026-03-21 08:00"
+        },
+        {
+            "id": 7,
+            "prova_id": 4,
+            "localidade_id": 1,
+            "local_nome": "Colégio Estadual Central",
+            "endereco": "Av. Presidente Vargas, 1000 — Centro — Rio de Janeiro\/RJ",
+            "sala": "101",
+            "capacidade": 40,
+            "horario": "2026-03-22 08:00"
+        },
+        {
+            "id": 8,
+            "prova_id": 4,
+            "localidade_id": 2,
+            "local_nome": "Escola Estadual Afonso Pena",
+            "endereco": "Av. Afonso Pena, 500 — Centro — Belo Horizonte\/MG",
+            "sala": "201",
+            "capacidade": 40,
+            "horario": "2026-03-22 08:00"
+        }
+    ]
+}
